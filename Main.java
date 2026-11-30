@@ -19,17 +19,17 @@ public class Main {
 
     // ------------------------- PARAMETROS (altere aqui) -------------------------
     static final int QUANTUM = 4;
-    static int DURACAO = 100;      // duracao da geracao de processos
+    static int DURACAO = 100000;      // duracao da geracao de processos
     static int MIN_EXEC = 2;
-    static int MAX_EXEC = 12;
+    static int MAX_EXEC = 80;
     static int MIN_PRIO = 1;
     static int MAX_PRIO = 5;
-    static int LIMITE = 10;        // maximo de processos admitidos ao mesmo tempo
+    static int LIMITE = 1000000;        // maximo de processos admitidos ao mesmo tempo
     static long SEMENTE = 42;
     static boolean MENOR_NUMERO_MAIOR_PRIORIDADE = true;
 
     static boolean MOSTRAR_PASSO_A_PASSO = true;   // false = so resultados
-    static String PERFIL_DETALHADO = "moderate";   // light, moderate, heavy ou burst
+    static String PERFIL_DETALHADO = "burst";   // light, moderate, heavy ou burst
     static final String[] PERFIS = {"light", "moderate", "heavy", "burst"};
     // ----------------------------------------------------------------------------
 
